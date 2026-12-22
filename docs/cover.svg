@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 505" width="1200" height="505" role="img" aria-label="cachebreak: Why your prompt cache misses, to the exact character">
+<clipPath id="c"><rect width="1200" height="505" rx="14"/></clipPath>
+<g clip-path="url(#c)">
+<rect width="1200" height="505" fill="#15181B"/>
+<rect width="1200" height="196" fill="#F2B632"/>
+<text x="48" y="104" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="76" font-weight="700" letter-spacing="-3" fill="#15181B">cachebreak</text>
+<text x="51" y="156" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="29" fill="#15181B">Why your prompt cache misses, to the exact character</text>
+<text x="1152" y="52" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#15181B">Saving tokens</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="19" fill="#B9C0C6">
+<text x="48" y="246" xml:space="preserve"><tspan fill="#F2B632">$</tspan><tspan fill="#fff"> npx github:cacawaca/cachebreak turn1.json turn2.json</tspan></text>
+<text x="48" y="273" xml:space="preserve">turn1.json -&gt; turn2.json</text>
+<text x="48" y="300" xml:space="preserve">first difference: system[0].text, character 71 (timestamp)</text>
+<text x="48" y="327" xml:space="preserve">  turn1.json: ... shop.\nCurrent time: 2026-12-22 &gt;&gt;10:15:03&lt;&lt;\n\nRefunds are possible within 30</text>
+<text x="48" y="354" xml:space="preserve">  turn2.json: ... shop.\nCurrent time: 2026-12-22 &gt;&gt;10:16:44&lt;&lt;\n\nRefunds are possible within 30</text>
+<text x="48" y="381" xml:space="preserve">the same up to there: <tspan fill="#F2B632">~57</tspan> tokens (10%), from there on: <tspan fill="#F2B632">~542</tspan></text>
+<text x="48" y="408" xml:space="preserve">cache: nothing can be read, every cache_control of the earlier request is at or after the diffe…</text>
+<text x="48" y="435" xml:space="preserve">Move the time after everything that should be cached, for example into the last message.</text>
+<text x="48" y="462" xml:space="preserve"><tspan fill="#FF8A7A">BROKEN</tspan></text>
+</g>
+</g>
+</svg>
