@@ -1,0 +1,37 @@
+{
+  "name": "cachebreak",
+  "version": "0.1.0",
+  "description": "Find out why prompt caching misses: compares LLM requests, points at the first byte that broke the prefix, and says what to change.",
+  "type": "module",
+  "bin": {
+    "cachebreak": "bin/cachebreak.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "prompt-caching",
+    "cache-control",
+    "anthropic",
+    "openai",
+    "claude",
+    "llm",
+    "tokens",
+    "cost",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/cachebreak.git"
+  }
+}
